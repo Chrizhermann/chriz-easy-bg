@@ -1,39 +1,131 @@
 # Chriz Easy BG (CEBG)
 
-**Early release — expect bugs.** A few-click installer for Chriz's curated
-Baldur's Gate / Enhanced Edition Trilogy setup.
+A one-click Windows installer and launcher for ChrizFader's curated **Baldur's Gate: Enhanced
+Edition + Siege of Dragonspear + Baldur's Gate II: Enhanced Edition** playthrough joined via
+**EET** (**468 default components across 70 install runs and 56 mods** in app `v0.1.7` /
+collection `0.1.4`).
 
-Visit [the collection page](https://bg.chrizfader.org/collection) for the quick
-start guide, contents, roadmap and download. Signed installer packages and their
-checksums are published under [Releases](https://github.com/Chrizhermann/chriz-easy-bg/releases).
-Each release includes its tested scope and known limitations.
+- **Player Guide & Mod List:** **[bg.chrizfader.org/collection](https://bg.chrizfader.org/collection)**
+- **Rules & Balance Changes:** **[bg.chrizfader.org/rules](https://bg.chrizfader.org/rules)**
+- **Download Installer:** **[Latest Release](https://github.com/Chrizhermann/chriz-easy-bg/releases/latest)**
 
-You need your own clean BG:EE + Siege of Dragonspear and BGII:EE installations.
-The initial verified profiles are English Steam 2.7.3 on Windows. CEBG makes a
-separate modded copy; it does not supply the games or redistribute third-party mods.
+---
 
-The recommended setup follows the stream's curated baseline plus the approved
-changes described per release. Customize offers alternatives, but not every
-combination is tested. Evandra temporarily needs one official manual download,
-or can be skipped before installation.
+## Part 1: For Players
 
-App updates are signed and deliver newer bundled setup recipes. Updating CEBG does
-not change an existing game or save; a new setup is installed separately. Safe
-in-place game hot-patching is not included in the first alpha.
+<p align="center">
+  <img src="docs/images/cebg-install.png" alt="Chriz Easy BG Candlekeep theme install screen" width="49%" />
+  <img src="docs/images/cebg-customize.png" alt="Chriz Easy BG Candlekeep theme Customize screen" width="49%" />
+</p>
 
-This repository hosts public distributions, update metadata and player-facing
-information. Mod credit belongs to the original authors; source and project links
-are retained in the recipe. Please report problems with the CEBG version and logs,
-after checking logs for personal paths or other information you do not wish to share.
+Chriz Easy BG copies your own clean trilogy games into a separate destination folder, downloads
+and verifies every mod from its official source, installs them in tested order, and serves as a
+clean launcher afterward. Your original games and saves are never modified.
 
-The updater signature is not a Windows Authenticode publisher certificate. The
-installer may show an unknown-publisher warning. Obtain downloads only from the
-official page or this repository, and compare the published SHA-256 checksum.
+### What You Need
 
-## Source code
+- **64-bit Windows 10 or 11** and an active internet connection during installation.
+- **Your own clean `2.7.3.0` installations** of **Baldur's Gate: Enhanced Edition + Siege of
+  Dragonspear** and **Baldur's Gate II: Enhanced Edition**:
+  - English Steam `2.7.3.0` is tested;
+  - GOG (`BaldurII.exe` handled automatically), Beamdog, and other usable Windows copies install
+    as **Less tested** with a notice; mods install in English.
+- **About 62 GB of free disk space** (preflight upper-bound estimate covering copied game files,
+  ~9–10 GB of download/unpack cache, and safety margin). Installs onto **NTFS, exFAT, and FAT32**
+  drives.
 
-CEBG's installer and recipe tooling are available in the
-[public source repository](https://github.com/Chrizhermann/chriz-bg-collection),
-under MIT for CEBG-owned material. Third-party dependencies retain their licenses;
-see the source repository's notices and [Windows build guide](https://github.com/Chrizhermann/chriz-bg-collection/blob/main/docs/BUILDING.md).
-This distribution repository remains the home of official downloads and the updater feed.
+### Quick Install Guide
+
+1. **Download and open CEBG** from [bg.chrizfader.org/collection](https://bg.chrizfader.org/collection)
+   or [Latest Release](https://github.com/Chrizhermann/chriz-easy-bg/releases/latest). Close the
+   games and any save editors first.
+2. **Confirm game sources & destination:** Check the detected BG:EE + SoD and BG2:EE folders (or
+   use **Change source**), enter an **Install name**, and choose a new, empty **Install location**
+   outside your Steam/GOG folders.
+3. **Recommended or Customize:** Leave **Chris's Recommended** ready (optionally toggle
+   **Challenge Mode** right on the install screen), or open **Customize** to pick a UI theme, add
+   optional quests/companions, or insert manual-mod pauses.
+4. **Click Install Chriz Easy BG:** Keep your PC awake. Download or skip **Evandra** when prompted,
+   and use **Pause after current mod** anytime to resume later from **My installs**.
+5. **Click Play Chriz Easy BG:** Optionally enable **Start Radar with the game** to run **BG Radar
+   Overlay** alongside play. The modded copy keeps its own isolated profile in Documents so saves
+   and portraits stay separate.
+
+### Gameplay Highlights
+
+- **One seamless saga (BG1 → SoD → SoA → ToB):** Joins the full trilogy with **EET**, **SoD Remix**
+  (cuts filler, brings classic BG1 companions in earlier, revamps Bridgefort, Boareskyr Bridge, and
+  Avernus), and **Ascension** for Throne of Bhaal.
+- **Smarter tactical combat & balance:** **Sword Coast Stratagems**, **Spell Revisions**, **BG
+  Rebalance** (True Time Stop, Round Clock, fairer spells and items, Apex Dragons), **Rogue
+  Rebalancing**, **IWDification** spells, and **Chriz BG Modpack** (companion continuity,
+  reader-level scroll casting, fixes, and optional **Challenge Mode** XP caps & banking).
+- **Kits, companions & randomized loot:** **The Artisan's Kitpack**, **Bardic Wonders**,
+  companions (**Evandra**, **Fade**, **Pai'Na**, **Sarah**, **Safana in Amn**, **Sirene**,
+  **Xan**, **Yeslick**), **18 custom player voicepacks**, and **Item Randomiser**.
+- **Quality of life & visuals:** **EEex** (Left-Shift spell overview, empty-container shading,
+  cooldown timers, LuaJIT), **BuffBot** (`F11` party buff automation), **Bubb's Spell Menu
+  Extended**, **Chriz Overhead Text**, **Baldur's Gate Graphical Overhaul**, **Hidden Gameplay
+  Options**, and **The Tweaks Anthology**.
+
+### App Features
+
+- **Verified downloads & resilient install flow:** Checks every archive against its pinned SHA-256
+  hash and guides you cleanly through changed downloads or individual component prompts without
+  throwing away finished steps.
+- **Pause & resume:** **Pause after current mod** stops cleanly between mods so you can continue
+  later from **My installs**.
+- **In-app Updates & BuffBot updates:** **Updates → Update CEBG app** updates the installer without
+  touching your games; **Updates → BuffBot** updates BuffBot in place with a backup and **Undo**;
+  **Create updated installation** builds a fresh folder when a new collection ships (preserving
+  running playthroughs without unsafe full-stack surgery).
+- **Feedback & Diagnostics:** **Feedback**, **Report this problem**, and **Export diagnostics**
+  (with Windows user and PC names redacted) prepare clean reports for GitHub or Discord.
+
+---
+
+## Part 2: Limitations, Source & License
+
+### Known Limitations & Verification
+
+- **Windows unknown-publisher prompt:** Installer packages carry a signed Tauri/Minisign updater
+  signature, not a Windows Authenticode publisher certificate, so Windows SmartScreen may warn
+  about an unknown publisher. Download only from **[bg.chrizfader.org/collection](https://bg.chrizfader.org/collection)**
+  or this repository's **[Releases](https://github.com/Chrizhermann/chriz-easy-bg/releases)** and
+  verify the `SHA256SUMS` digest:
+  ```powershell
+  Get-FileHash .\Chriz.Easy.BG_0.1.7_x64-setup.exe -Algorithm SHA256
+  ```
+- **Testing scope:** Only English Steam `2.7.3.0` is fully tested; optional **Customize**
+  combinations and manual-mod pauses cannot all be playtested individually.
+- **Evandra manual download:** **Evandra** must be downloaded manually from its official
+  Gibberlings3 page when prompted (or skipped before installation).
+
+### Help, Discord & Issue Reports
+
+- **Player Guide & Troubleshooting:** [bg.chrizfader.org/collection](https://bg.chrizfader.org/collection) ·
+  [Troubleshooting & Backup Guide](https://github.com/Chrizhermann/chriz-bg-collection/blob/main/docs/troubleshooting.md)
+- **Community & Bug Reports:** [ChrizFader's Discord](https://discord.gg/RtXjRzy68k) or
+  [GitHub Issues](https://github.com/Chrizhermann/chriz-easy-bg/issues). Export diagnostics in the
+  app first and check logs for any personal details before sharing.
+
+### Source Code & Mod Credits
+
+- **Source Repository:** CEBG's installer UI, Rust engine, and recipes are open source in
+  [`Chrizhermann/chriz-bg-collection`](https://github.com/Chrizhermann/chriz-bg-collection) — see
+  the [Windows build guide](https://github.com/Chrizhermann/chriz-bg-collection/blob/main/docs/BUILDING.md).
+  This repository hosts official releases, the `alpha` updater feed, and player documentation.
+- **Mod Credits:** Credit for all included mods belongs to their original authors. View the full
+  curated mod list and live install order at **[bg.chrizfader.org/collection](https://bg.chrizfader.org/collection)**
+  and **[bg.chrizfader.org/weidulog](https://bg.chrizfader.org/weidulog)**, plus the
+  `component-inventory.json` attached to each release.
+
+### License
+
+The documentation and files in this repository — as well as CEBG's own installer, engine, and
+recipe tooling in [`chriz-bg-collection`](https://github.com/Chrizhermann/chriz-bg-collection) —
+are licensed under the **MIT License** (see [LICENSE](LICENSE)).
+
+Third-party mods retain their original authors' rights and licenses and are **not** redistributed
+by CEBG. Bundled software and font dependencies retain their respective terms; see
+[`THIRD_PARTY_NOTICES.md`](https://github.com/Chrizhermann/chriz-bg-collection/blob/main/THIRD_PARTY_NOTICES.md).
