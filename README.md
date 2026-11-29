@@ -2,8 +2,8 @@
 
 A one-click Windows installer and launcher for ChrizFader's curated **Baldur's Gate: Enhanced
 Edition + Siege of Dragonspear + Baldur's Gate II: Enhanced Edition** playthrough joined via
-**EET** (**468 default components across 70 install runs and 56 mods** in app `v0.1.7` /
-collection `0.1.4`).
+**EET** (**477 default components across 71 install runs and 57 mods** in app `v0.1.8` /
+collection `0.1.5`).
 
 - **Player Guide & Mod List:** **[bg.chrizfader.org/collection](https://bg.chrizfader.org/collection)**
 - **Rules & Balance Changes:** **[bg.chrizfader.org/rules](https://bg.chrizfader.org/rules)**
@@ -57,16 +57,19 @@ clean launcher afterward. Your original games and saves are never modified.
   (cuts filler, brings classic BG1 companions in earlier, revamps Bridgefort, Boareskyr Bridge, and
   Avernus), and **Ascension** for Throne of Bhaal.
 - **Smarter tactical combat & balance:** **Sword Coast Stratagems**, **Spell Revisions**, **BG
-  Rebalance** (True Time Stop, Round Clock, fairer spells and items, Apex Dragons), **Rogue
-  Rebalancing**, **IWDification** spells, and **Chriz BG Modpack** (companion continuity,
-  reader-level scroll casting, fixes, and optional **Challenge Mode** XP caps & banking).
+  Rebalance** (True Time Stop, Round Clock, Ducal Palace Coronation hostility & Confusion fix,
+  fairer spells and items, Apex Dragons), **Rogue Rebalancing**, **IWDification** spells, and
+  **Chriz BG Modpack** (companion continuity, Rasaad BG1 ambush guard, reader-level scroll
+  casting, Fast Traps, BG1 early-party XP boost, instant Watcher's Keep teleporters, fixes, and
+  optional **Challenge Mode** tweaks).
 - **Kits, companions & randomized loot:** **The Artisan's Kitpack**, **Bardic Wonders**,
   companions (**Evandra**, **Fade**, **Pai'Na**, **Sarah**, **Safana in Amn**, **Sirene**,
   **Xan**, **Yeslick**), **18 custom player voicepacks**, and **Item Randomiser**.
 - **Quality of life & visuals:** **EEex** (Left-Shift spell overview, empty-container shading,
   cooldown timers, LuaJIT), **BuffBot** (`F11` party buff automation), **Bubb's Spell Menu
-  Extended**, **Chriz Overhead Text**, **Baldur's Gate Graphical Overhaul**, **Hidden Gameplay
-  Options**, and **The Tweaks Anthology**.
+  Extended**, **Chriz Overhead Text**, **Chriz Multiplayer Fix** (lobby crash fix and Load-screen
+  save copy), **Baldur's Gate Graphical Overhaul**, **Hidden Gameplay Options**, and **The Tweaks
+  Anthology**.
 
 ### App Features
 
@@ -94,7 +97,7 @@ clean launcher afterward. Your original games and saves are never modified.
   or this repository's **[Releases](https://github.com/Chrizhermann/chriz-easy-bg/releases)** and
   verify the `SHA256SUMS` digest:
   ```powershell
-  Get-FileHash .\Chriz.Easy.BG_0.1.7_x64-setup.exe -Algorithm SHA256
+  Get-FileHash .\Chriz.Easy.BG_0.1.8_x64-setup.exe -Algorithm SHA256
   ```
 - **Testing scope:** Only English Steam `2.7.3.0` is fully tested; optional **Customize**
   combinations and manual-mod pauses cannot all be playtested individually.
