@@ -2,8 +2,8 @@
 
 A one-click Windows installer and launcher for ChrizFader's curated **Baldur's Gate: Enhanced
 Edition + Siege of Dragonspear + Baldur's Gate II: Enhanced Edition** playthrough joined via
-**EET** (**482 default components across 71 install runs and 57 mods** in app `v0.1.11` /
-collection `0.1.8`).
+**EET** (**483 default components across 72 install runs and 58 mods** in app `v0.1.12` /
+collection `0.1.9`).
 
 - **Player Guide & Mod List:** **[bg.chrizfader.org/collection](https://bg.chrizfader.org/collection)**
 - **Rules & Balance Changes:** **[bg.chrizfader.org/rules](https://bg.chrizfader.org/rules)**
@@ -68,7 +68,8 @@ clean launcher afterward. Your original games and saves are never modified.
 - **Quality of life & visuals:** **EEex** (Left-Shift spell overview, empty-container shading,
   cooldown timers, LuaJIT), **BuffBot** (`F11` party buff automation), **Bubb's Spell Menu
   Extended**, **Chriz Overhead Text**, **Chriz Multiplayer Fix** (lobby crash fix and Load-screen
-  save copy), **Baldur's Gate Graphical Overhaul**, **Hidden Gameplay Options**, and **The Tweaks
+  save copy), **Chriz Object Pool** (eliminates the 32,768-object session crash in long runs),
+  **Baldur's Gate Graphical Overhaul**, **Hidden Gameplay Options**, and **The Tweaks
   Anthology**.
 
 ### App Features
@@ -97,7 +98,7 @@ clean launcher afterward. Your original games and saves are never modified.
   or this repository's **[Releases](https://github.com/Chrizhermann/chriz-easy-bg/releases)** and
   verify the `SHA256SUMS` digest:
   ```powershell
-  Get-FileHash .\Chriz.Easy.BG_0.1.11_x64-setup.exe -Algorithm SHA256
+  Get-FileHash .\Chriz.Easy.BG_0.1.12_x64-setup.exe -Algorithm SHA256
   ```
 - **Testing scope:** Only English Steam `2.7.3.0` is fully tested; optional **Customize**
   combinations and manual-mod pauses cannot all be playtested individually.
