@@ -2,8 +2,8 @@
 
 A one-click Windows installer and launcher for ChrizFader's curated **Baldur's Gate: Enhanced
 Edition + Siege of Dragonspear + Baldur's Gate II: Enhanced Edition** playthrough joined via
-**EET** (**490 default components across 72 install runs and 58 mods** in app `v0.1.14` /
-collection `0.1.11`).
+**EET** (**490 default components across 72 install runs and 58 mods** in app `v0.1.15` /
+collection `0.1.12`).
 
 - **Player Guide & Mod List:** **[bg.chrizfader.org/collection](https://bg.chrizfader.org/collection)**
 - **Rules & Balance Changes:** **[bg.chrizfader.org/rules](https://bg.chrizfader.org/rules)**
@@ -66,11 +66,12 @@ clean launcher afterward. Your original games and saves are never modified.
   companions (**Evandra**, **Fade**, **Pai'Na**, **Sarah**, **Safana in Amn**, **Sirene**,
   **Xan**, **Yeslick**), **18 custom player voicepacks**, and **Item Randomiser**.
 - **Quality of life & visuals:** **EEex** (Left-Shift spell overview, empty-container shading,
-  cooldown timers, LuaJIT), **BuffBot** (`F11` party buff automation), **Bubb's Spell Menu
-  Extended**, **Chriz Overhead Text**, **Chriz Multiplayer Fix** (lobby crash fix and Load-screen
-  save copy), **Chriz Object Pool** (eliminates the 32,768-object session crash in long runs),
-  **Baldur's Gate Graphical Overhaul**, **Hidden Gameplay Options**, and **The Tweaks
-  Anthology**.
+  cooldown timers, LuaJIT), **BuffBot** (`F11` party buff automation + multiplayer guest preset
+  persistence), **Bubb's Spell Menu Extended**, **Chriz Overhead Text**, **Chriz Multiplayer Fix**
+  (lobby crash fix and Load-screen save copy), **Chriz Object Pool** (eliminates the 32,768-object
+  session crash in long runs), **Baldur's Gate Graphical Overhaul**, **Hidden Gameplay Options**,
+  **The Tweaks Anthology**, and **high-FPS frame pacing** (automatic Infinity UI++ HUD frame
+  throttle, zero idle background scans, and `EEex Options` crash/translation fixes).
 
 ### App Features
 
@@ -98,8 +99,9 @@ clean launcher afterward. Your original games and saves are never modified.
   or this repository's **[Releases](https://github.com/Chrizhermann/chriz-easy-bg/releases)** and
   verify the `SHA256SUMS` digest:
   ```powershell
-  Get-FileHash .\Chriz.Easy.BG_0.1.14_x64-setup.exe -Algorithm SHA256
+  Get-FileHash .\Chriz.Easy.BG_0.1.15_x64-setup.exe -Algorithm SHA256
   ```
+  (`2aeaa41bf87f8a242c3da843435150f31f2c1b251b0cd6e668662d3acf941a57` for `v0.1.15`)
 - **Testing scope:** Only English Steam `2.7.3.0` is fully tested; optional **Customize**
   combinations and manual-mod pauses cannot all be playtested individually.
 - **Evandra manual download:** **Evandra** must be downloaded manually from its official
