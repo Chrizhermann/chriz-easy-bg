@@ -2,8 +2,8 @@
 
 A one-click Windows installer and launcher for ChrizFader's curated **Baldur's Gate: Enhanced
 Edition + Siege of Dragonspear + Baldur's Gate II: Enhanced Edition** playthrough joined via
-**EET** (**490 default components across 72 install runs and 58 mods** in app `v0.1.16` /
-collection `0.1.13`).
+**EET** (**490 default components across 72 install runs and 58 mods** in app `v0.1.17` /
+collection `0.1.14`).
 
 - **Player Guide & Mod List:** **[bg.chrizfader.org/collection](https://bg.chrizfader.org/collection)**
 - **Rules & Balance Changes:** **[bg.chrizfader.org/rules](https://bg.chrizfader.org/rules)**
@@ -99,9 +99,9 @@ clean launcher afterward. Your original games and saves are never modified.
   or this repository's **[Releases](https://github.com/Chrizhermann/chriz-easy-bg/releases)** and
   verify the `SHA256SUMS` digest:
   ```powershell
-  Get-FileHash .\Chriz.Easy.BG_0.1.16_x64-setup.exe -Algorithm SHA256
+  Get-FileHash .\Chriz.Easy.BG_0.1.17_x64-setup.exe -Algorithm SHA256
   ```
-  (`70ba9c105645e18b358990af0d404af02b5b1f2e2d0924f1d858d0cea27426d2` for `v0.1.16`)
+  (`7b53a2b90c14b36a16b53aa37b183d5801c92b5705a9cc116a79e6b867780089` for `v0.1.17`)
 - **Testing scope:** Only English Steam `2.7.3.0` is fully tested; optional **Customize**
   combinations and manual-mod pauses cannot all be playtested individually.
 - **Evandra manual download:** **Evandra** must be downloaded manually from its official
