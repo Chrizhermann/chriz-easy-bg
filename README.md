@@ -99,9 +99,9 @@ clean launcher afterward. Your original games and saves are never modified.
   or this repository's **[Releases](https://github.com/Chrizhermann/chriz-easy-bg/releases)** and
   verify the `SHA256SUMS` digest:
   ```powershell
-  Get-FileHash .\Chriz.Easy.BG_0.1.19_x64-setup.exe -Algorithm SHA256
+  Get-FileHash .\Chriz.Easy.BG_0.1.20_x64-setup.exe -Algorithm SHA256
   ```
-  (`03acfcc3cf705bbb0f24e748fd9a4e42284b75a652d19e8967e800d5b89d31f1` for `v0.1.19`)
+  (`a7d828dd188a0fc4726b739d9985e38f8d89f3f9a050a14b700a8ca0bd1c1873` for `v0.1.20`)
 - **Testing scope:** Only English Steam `2.7.3.0` is fully tested; optional **Customize**
   combinations and manual-mod pauses cannot all be playtested individually.
 - **Evandra manual download:** **Evandra** must be downloaded manually from its official
