@@ -2,8 +2,8 @@
 
 A one-click Windows installer and launcher for ChrizFader's curated **Baldur's Gate: Enhanced
 Edition + Siege of Dragonspear + Baldur's Gate II: Enhanced Edition** playthrough joined via
-**EET** (**494 default components across 72 install runs and 58 mods** in app `v0.1.24` /
-collection `0.1.20`).
+**EET** (**495 default components across 73 install runs and 59 mods** in app `v0.1.25` /
+collection `0.1.22`).
 
 - **Player Guide & Mod List:** **[bg.chrizfader.org/collection](https://bg.chrizfader.org/collection)**
 - **Rules & Balance Changes:** **[bg.chrizfader.org/rules](https://bg.chrizfader.org/rules)**
@@ -57,7 +57,7 @@ clean launcher afterward. Your original games and saves are never modified.
   (cuts filler, brings classic BG1 companions in earlier, revamps Bridgefort, Boareskyr Bridge, and
   Avernus), and **Ascension** for Throne of Bhaal.
 - **Smarter tactical combat & balance:** **Sword Coast Stratagems**, **Spell Revisions**, **BG
-  Rebalance** (`v0.8.18`: True Time Stop, Round Clock, Ducal Palace Coronation hostility & Confusion
+  Rebalance** (`v0.8.19`: True Time Stop, Round Clock, Ducal Palace Coronation hostility & Confusion
   fix, fairer spells and items, AoE ranged on-hit fix, Apex Dragons, and optional Challenge Mode
   combat exit locks & dungeon pursuit), **Rogue Rebalancing**, **IWDification** spells, and
   **Chriz BG Modpack** (companion continuity, Rasaad BG1 ambush guard, reader-level scroll
@@ -71,7 +71,7 @@ clean launcher afterward. Your original games and saves are never modified.
   *Auto-Pause: Spell Cast* suppression during buff runs, and multiplayer guest preset persistence),
   **Bubb's Spell Menu Extended**, **Chriz Overhead Text**, **Chriz Multiplayer Fix**
   (lobby crash fix and Load-screen save copy), **Chriz Object Pool** (eliminates the 32,768-object
-  session crash in long runs), **Baldur's Gate Graphical Overhaul**, **Hidden Gameplay Options**,
+  session crash in long runs), **Chriz Summon Formations** (`v0.1.0`: smart Vanguard & Protective Ring summon positioning), **Baldur's Gate Graphical Overhaul**, **Hidden Gameplay Options**,
   **The Tweaks Anthology**, and **high-FPS frame pacing** (automatic Infinity UI++ HUD frame
   throttle, zero idle background scans, and `EEex Options` crash/translation fixes).
 
@@ -101,9 +101,9 @@ clean launcher afterward. Your original games and saves are never modified.
   or this repository's **[Releases](https://github.com/Chrizhermann/chriz-easy-bg/releases)** and
   verify the `SHA256SUMS` digest:
   ```powershell
-  Get-FileHash .\Chriz.Easy.BG_0.1.24_x64-setup.exe -Algorithm SHA256
+  Get-FileHash .\Chriz.Easy.BG_0.1.25_x64-setup.exe -Algorithm SHA256
   ```
-  (`c104326032af3c159a93d9b92e4359d50cab1139318f84f34e412a9e3c089b10` for `v0.1.24`)
+  (`1765503cf97834ae35f6980e2eb14d6fa0566da77f58f59cc8df5c1c81856ee3` for `v0.1.25`)
 - **Testing scope:** Only English Steam `2.7.3.0` is fully tested; optional **Customize**
   combinations and manual-mod pauses cannot all be playtested individually.
 - **Evandra manual download:** **Evandra** must be downloaded manually from its official
