@@ -2,8 +2,8 @@
 
 A one-click Windows installer and launcher for ChrizFader's curated **Baldur's Gate: Enhanced
 Edition + Siege of Dragonspear + Baldur's Gate II: Enhanced Edition** playthrough joined via
-**EET** (**495 default components across 73 install runs and 59 mods** in app `v0.1.26` /
-collection `0.1.23`).
+**EET** (**495 default components across 73 install runs and 59 mods** in app `v0.1.27` /
+collection `0.1.24`).
 
 - **Player Guide & Mod List:** **[bg.chrizfader.org/collection](https://bg.chrizfader.org/collection)**
 - **Rules & Balance Changes:** **[bg.chrizfader.org/rules](https://bg.chrizfader.org/rules)**
@@ -53,9 +53,9 @@ clean launcher afterward. Your original games and saves are never modified.
 
 ### Gameplay Highlights
 
-- **One seamless saga (BG1 → SoD → SoA → ToB):** Joins the full trilogy with **EET**, **SoD Remix**
-  (cuts filler, brings classic BG1 companions in earlier, revamps Bridgefort, Boareskyr Bridge, and
-  Avernus), and **Ascension** for Throne of Bhaal.
+- **One seamless saga (BG1 → SoD → SoA → ToB):** Joins the full trilogy with **EET**, **SoD Remix** (0.6.19: direct Ducal Palace opening, silent lump-sum XP, post-War-Council Korlasz,
+  engine-native pre-SoD 3-choice Skip menu, early BG1 companions, revamped Bridgefort, Boareskyr
+  Bridge, and Avernus), and **Ascension** for Throne of Bhaal.
 - **Smarter tactical combat & balance:** **Sword Coast Stratagems**, **Spell Revisions**, **BG
   Rebalance** (`v0.8.20`: True Time Stop, Round Clock, Ducal Palace Coronation hostility & Confusion
   fix, fairer spells and items, AoE ranged on-hit fix, Apex Dragons, and optional Challenge Mode
@@ -101,9 +101,9 @@ clean launcher afterward. Your original games and saves are never modified.
   or this repository's **[Releases](https://github.com/Chrizhermann/chriz-easy-bg/releases)** and
   verify the `SHA256SUMS` digest:
   ```powershell
-  Get-FileHash .\Chriz.Easy.BG_0.1.26_x64-setup.exe -Algorithm SHA256
+  Get-FileHash .\Chriz.Easy.BG_0.1.27_x64-setup.exe -Algorithm SHA256
   ```
-  (`373acbe2e570bf7e296e8c0647496402a34666329f7ecaf8690551cbcc03171f` for `v0.1.26`)
+  (`86ec426f22a75cf2c027a271423398f182f5eed9387cee50978e64c38bdf721d` for `v0.1.27`)
 - **Testing scope:** Only English Steam `2.7.3.0` is fully tested; optional **Customize**
   combinations and manual-mod pauses cannot all be playtested individually.
 - **Evandra manual download:** **Evandra** must be downloaded manually from its official
