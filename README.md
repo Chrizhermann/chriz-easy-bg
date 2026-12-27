@@ -103,7 +103,7 @@ clean launcher afterward. Your original games and saves are never modified.
   ```powershell
   Get-FileHash .\Chriz.Easy.BG_0.1.26_x64-setup.exe -Algorithm SHA256
   ```
-  (`1765503cf97834ae35f6980e2eb14d6fa0566da77f58f59cc8df5c1c81856ee3` for `v0.1.26`)
+  (`373acbe2e570bf7e296e8c0647496402a34666329f7ecaf8690551cbcc03171f` for `v0.1.26`)
 - **Testing scope:** Only English Steam `2.7.3.0` is fully tested; optional **Customize**
   combinations and manual-mod pauses cannot all be playtested individually.
 - **Evandra manual download:** **Evandra** must be downloaded manually from its official
