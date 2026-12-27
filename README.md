@@ -2,8 +2,8 @@
 
 A one-click Windows installer and launcher for ChrizFader's curated **Baldur's Gate: Enhanced
 Edition + Siege of Dragonspear + Baldur's Gate II: Enhanced Edition** playthrough joined via
-**EET** (**495 default components across 73 install runs and 59 mods** in app `v0.1.27` /
-collection `0.1.24`).
+**EET** (**490 default components across 73 install runs and 59 mods** in app `v0.1.28` /
+collection `0.1.25`).
 
 - **Player Guide & Mod List:** **[bg.chrizfader.org/collection](https://bg.chrizfader.org/collection)**
 - **Rules & Balance Changes:** **[bg.chrizfader.org/rules](https://bg.chrizfader.org/rules)**
@@ -43,8 +43,8 @@ clean launcher afterward. Your original games and saves are never modified.
    use **Change source**), enter an **Install name**, and choose a new, empty **Install location**
    outside your Steam/GOG folders.
 3. **Recommended or Customize:** Leave **Chris's Recommended** ready (optionally toggle
-   **Challenge Mode** right on the install screen), or open **Customize** to pick a UI theme, add
-   optional quests/companions, or insert manual-mod pauses.
+   **Challenge Mode** or **Chriz Item Randomiser** right on the install screen), or open
+   **Customize** to pick a UI theme, add optional quests/companions, or insert manual-mod pauses.
 4. **Click Install Chriz Easy BG:** Keep your PC awake. Download or skip **Evandra** when prompted,
    and use **Pause after current mod** anytime to resume later from **My installs**.
 5. **Click Play Chriz Easy BG:** Optionally enable **Start Radar with the game** to run **BG Radar
@@ -65,7 +65,10 @@ clean launcher afterward. Your original games and saves are never modified.
   optional **Challenge Mode** tweaks).
 - **Kits, companions & randomized loot:** **The Artisan's Kitpack**, **Bardic Wonders**,
   companions (**Evandra**, **Fade**, **Pai'Na**, **Sarah**, **Safana in Amn**, **Sirene**,
-  **Xan**, **Yeslick**), **18 custom player voicepacks**, and **Item Randomiser**.
+  **Xan**, **Yeslick**), **18 custom player voicepacks**, and **Chriz Item Randomiser** (`v1.1.2`:
+  default-ON Main Choice switch, automatic post-install default setup that disables cursed-item
+  disguises when *Hide Unidentified Item Appearance* is selected, and a **Configure Item Randomiser**
+  button on the launcher home screen).
 - **Quality of life & visuals:** **EEex** (Left-Shift spell overview, empty-container shading,
   cooldown timers, LuaJIT), **In-game Quality of Life** (`Options -> EEex -> Quality of Life`: live Out-of-Combat Movement & Casting Speed, Fast Trap Detection, and Unpaused Inventory toggles — also patchable onto existing installs via **Updates -> In-game Quality of Life**), **Container QoL** (`Store All`, auto-identify, direct scroll scribing & potion use inside bags), **Store & Fence** (6-tier immersive word readout + live *Show Exact Steal Numbers* toggle), optional **Once-per-spell scribing XP** (Challenge Mode), **BuffBot** (`F11`, `v1.18.0`: party buff automation, temporary
   *Auto-Pause: Spell Cast* suppression during buff runs, and multiplayer guest preset persistence),
@@ -101,9 +104,9 @@ clean launcher afterward. Your original games and saves are never modified.
   or this repository's **[Releases](https://github.com/Chrizhermann/chriz-easy-bg/releases)** and
   verify the `SHA256SUMS` digest:
   ```powershell
-  Get-FileHash .\Chriz.Easy.BG_0.1.27_x64-setup.exe -Algorithm SHA256
+  Get-FileHash .\Chriz.Easy.BG_0.1.28_x64-setup.exe -Algorithm SHA256
   ```
-  (`86ec426f22a75cf2c027a271423398f182f5eed9387cee50978e64c38bdf721d` for `v0.1.27`)
+  (`c7941cf5708dabf4acfd9c3981e806851ced348529fe9a453bb755c7915cb54f` for `v0.1.28`)
 - **Testing scope:** Only English Steam `2.7.3.0` is fully tested; optional **Customize**
   combinations and manual-mod pauses cannot all be playtested individually.
 - **Evandra manual download:** **Evandra** must be downloaded manually from its official
