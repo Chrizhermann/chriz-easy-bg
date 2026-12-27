@@ -2,8 +2,8 @@
 
 A one-click Windows installer and launcher for ChrizFader's curated **Baldur's Gate: Enhanced
 Edition + Siege of Dragonspear + Baldur's Gate II: Enhanced Edition** playthrough joined via
-**EET** (**495 default components across 73 install runs and 59 mods** in app `v0.1.25` /
-collection `0.1.22`).
+**EET** (**495 default components across 73 install runs and 59 mods** in app `v0.1.26` /
+collection `0.1.23`).
 
 - **Player Guide & Mod List:** **[bg.chrizfader.org/collection](https://bg.chrizfader.org/collection)**
 - **Rules & Balance Changes:** **[bg.chrizfader.org/rules](https://bg.chrizfader.org/rules)**
@@ -57,7 +57,7 @@ clean launcher afterward. Your original games and saves are never modified.
   (cuts filler, brings classic BG1 companions in earlier, revamps Bridgefort, Boareskyr Bridge, and
   Avernus), and **Ascension** for Throne of Bhaal.
 - **Smarter tactical combat & balance:** **Sword Coast Stratagems**, **Spell Revisions**, **BG
-  Rebalance** (`v0.8.19`: True Time Stop, Round Clock, Ducal Palace Coronation hostility & Confusion
+  Rebalance** (`v0.8.20`: True Time Stop, Round Clock, Ducal Palace Coronation hostility & Confusion
   fix, fairer spells and items, AoE ranged on-hit fix, Apex Dragons, and optional Challenge Mode
   combat exit locks & dungeon pursuit), **Rogue Rebalancing**, **IWDification** spells, and
   **Chriz BG Modpack** (companion continuity, Rasaad BG1 ambush guard, reader-level scroll
@@ -101,9 +101,9 @@ clean launcher afterward. Your original games and saves are never modified.
   or this repository's **[Releases](https://github.com/Chrizhermann/chriz-easy-bg/releases)** and
   verify the `SHA256SUMS` digest:
   ```powershell
-  Get-FileHash .\Chriz.Easy.BG_0.1.25_x64-setup.exe -Algorithm SHA256
+  Get-FileHash .\Chriz.Easy.BG_0.1.26_x64-setup.exe -Algorithm SHA256
   ```
-  (`1765503cf97834ae35f6980e2eb14d6fa0566da77f58f59cc8df5c1c81856ee3` for `v0.1.25`)
+  (`1765503cf97834ae35f6980e2eb14d6fa0566da77f58f59cc8df5c1c81856ee3` for `v0.1.26`)
 - **Testing scope:** Only English Steam `2.7.3.0` is fully tested; optional **Customize**
   combinations and manual-mod pauses cannot all be playtested individually.
 - **Evandra manual download:** **Evandra** must be downloaded manually from its official
