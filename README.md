@@ -2,8 +2,8 @@
 
 A one-click Windows installer and launcher for ChrizFader's curated **Baldur's Gate: Enhanced
 Edition + Siege of Dragonspear + Baldur's Gate II: Enhanced Edition** playthrough joined via
-**EET** (**501 default components across 75 install runs and 59 mods** in app `v0.1.29` /
-collection `0.1.26`).
+**EET** (**501 default components across 75 install runs and 59 mods** in app `v0.1.30` /
+collection `0.1.27`).
 
 - **Player Guide & Mod List:** **[bg.chrizfader.org/collection](https://bg.chrizfader.org/collection)**
 - **Rules & Balance Changes:** **[bg.chrizfader.org/rules](https://bg.chrizfader.org/rules)**
@@ -59,11 +59,11 @@ clean launcher afterward. Your original games and saves are never modified.
   engine-native pre-SoD 3-choice Skip menu, early BG1 companions, revamped Bridgefort, Boareskyr
   Bridge, Avernus, and dormant-safe live-toggleable Insane bridge sequencers `257`), and **Ascension** for Throne of Bhaal.
 - **Smarter tactical combat & balance:** **Sword Coast Stratagems**, **Spell Revisions**, **BG
-  Rebalance** (`v0.8.21`: unified New Game *Choose Your Run* & Run Certificates, crash-safe Ironman
+  Rebalance** (`v0.8.22`: unified New Game *Choose Your Run* & Run Certificates, crash-safe Ironman
   backup journal, True Time Stop, Round Clock, Ducal Palace Coronation hostility & Confusion fix,
   fairer spells and items, AoE ranged on-hit fix, Apex Dragons, and dormant-safe live-toggleable
   Challenge Mode rules), **Rogue Rebalancing**, **IWDification** spells, and
-  **Chriz BG Modpack** (`v0.2.0-alpha.38`: companion continuity, Rasaad BG1 ambush guard, reader-level scroll
+  **Chriz BG Modpack** (`v0.2.0-alpha.39`: companion continuity, Rasaad BG1 ambush guard, reader-level scroll
   casting, Fast Traps, BG1 early-party XP boost, instant Watcher's Keep teleporters, fixes, and
   dormant-safe live-toggleable `235` / `652` / `680` Challenge Mode rules).
 - **Kits, companions & randomized loot:** **The Artisan's Kitpack**, **Bardic Wonders**,
@@ -109,7 +109,7 @@ clean launcher afterward. Your original games and saves are never modified.
   ```powershell
   Get-FileHash .\Chriz.Easy.BG_0.1.29_x64-setup.exe -Algorithm SHA256
   ```
-  (`16f3a73aea902b4b6b21a477a4930c83b80d456ce7b06a1d97c5f5d28387f4fc` for `v0.1.29`)
+  (`16f3a73aea902b4b6b21a477a4930c83b80d456ce7b06a1d97c5f5d28387f4fc` for `v0.1.30`)
 - **Testing scope:** Only English Steam `2.7.3.0` is fully tested; optional **Customize**
   combinations and manual-mod pauses cannot all be playtested individually.
 - **Evandra manual download:** **Evandra** must be downloaded manually from its official
