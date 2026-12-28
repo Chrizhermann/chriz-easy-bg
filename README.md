@@ -2,8 +2,8 @@
 
 A one-click Windows installer and launcher for ChrizFader's curated **Baldur's Gate: Enhanced
 Edition + Siege of Dragonspear + Baldur's Gate II: Enhanced Edition** playthrough joined via
-**EET** (**490 default components across 73 install runs and 59 mods** in app `v0.1.28` /
-collection `0.1.25`).
+**EET** (**501 default components across 75 install runs and 59 mods** in app `v0.1.29` /
+collection `0.1.26`).
 
 - **Player Guide & Mod List:** **[bg.chrizfader.org/collection](https://bg.chrizfader.org/collection)**
 - **Rules & Balance Changes:** **[bg.chrizfader.org/rules](https://bg.chrizfader.org/rules)**
@@ -42,9 +42,11 @@ clean launcher afterward. Your original games and saves are never modified.
 2. **Confirm game sources & destination:** Check the detected BG:EE + SoD and BG2:EE folders (or
    use **Change source**), enter an **Install name**, and choose a new, empty **Install location**
    outside your Steam/GOG folders.
-3. **Recommended or Customize:** Leave **Chris's Recommended** ready (optionally toggle
-   **Challenge Mode** or **Chriz Item Randomiser** right on the install screen), or open
-   **Customize** to pick a UI theme, add optional quests/companions, or insert manual-mod pauses.
+3. **Recommended or Customize:** Leave **Chris's Recommended** ready (all 11 Challenge Mode
+   members ship dormant-safe and live-toggleable under EEex so you choose **Gold (*Chriz
+   Challenge*)**, **Silver (*Adventurer's Run*)**, or **Custom Run** right at New Game — plus
+   toggle **Chriz Item Randomiser** on the install screen), or open **Customize** to pick a UI
+   theme, add optional quests/companions, or insert manual-mod pauses.
 4. **Click Install Chriz Easy BG:** Keep your PC awake. Download or skip **Evandra** when prompted,
    and use **Pause after current mod** anytime to resume later from **My installs**.
 5. **Click Play Chriz Easy BG:** Optionally enable **Start Radar with the game** to run **BG Radar
@@ -53,16 +55,17 @@ clean launcher afterward. Your original games and saves are never modified.
 
 ### Gameplay Highlights
 
-- **One seamless saga (BG1 → SoD → SoA → ToB):** Joins the full trilogy with **EET**, **SoD Remix** (0.6.19: direct Ducal Palace opening, silent lump-sum XP, post-War-Council Korlasz,
+- **One seamless saga (BG1 → SoD → SoA → ToB):** Joins the full trilogy with **EET**, **SoD Remix** (`v0.6.20`: direct Ducal Palace opening, silent lump-sum XP, post-War-Council Korlasz,
   engine-native pre-SoD 3-choice Skip menu, early BG1 companions, revamped Bridgefort, Boareskyr
-  Bridge, and Avernus), and **Ascension** for Throne of Bhaal.
+  Bridge, Avernus, and dormant-safe live-toggleable Insane bridge sequencers `257`), and **Ascension** for Throne of Bhaal.
 - **Smarter tactical combat & balance:** **Sword Coast Stratagems**, **Spell Revisions**, **BG
-  Rebalance** (`v0.8.20`: True Time Stop, Round Clock, Ducal Palace Coronation hostility & Confusion
-  fix, fairer spells and items, AoE ranged on-hit fix, Apex Dragons, and optional Challenge Mode
-  combat exit locks & dungeon pursuit), **Rogue Rebalancing**, **IWDification** spells, and
-  **Chriz BG Modpack** (companion continuity, Rasaad BG1 ambush guard, reader-level scroll
+  Rebalance** (`v0.8.21`: unified New Game *Choose Your Run* & Run Certificates, crash-safe Ironman
+  backup journal, True Time Stop, Round Clock, Ducal Palace Coronation hostility & Confusion fix,
+  fairer spells and items, AoE ranged on-hit fix, Apex Dragons, and dormant-safe live-toggleable
+  Challenge Mode rules), **Rogue Rebalancing**, **IWDification** spells, and
+  **Chriz BG Modpack** (`v0.2.0-alpha.38`: companion continuity, Rasaad BG1 ambush guard, reader-level scroll
   casting, Fast Traps, BG1 early-party XP boost, instant Watcher's Keep teleporters, fixes, and
-  optional **Challenge Mode** tweaks).
+  dormant-safe live-toggleable `235` / `652` / `680` Challenge Mode rules).
 - **Kits, companions & randomized loot:** **The Artisan's Kitpack**, **Bardic Wonders**,
   companions (**Evandra**, **Fade**, **Pai'Na**, **Sarah**, **Safana in Amn**, **Sirene**,
   **Xan**, **Yeslick**), **18 custom player voicepacks**, and **Chriz Item Randomiser** (`v1.1.2`:
@@ -104,9 +107,9 @@ clean launcher afterward. Your original games and saves are never modified.
   or this repository's **[Releases](https://github.com/Chrizhermann/chriz-easy-bg/releases)** and
   verify the `SHA256SUMS` digest:
   ```powershell
-  Get-FileHash .\Chriz.Easy.BG_0.1.28_x64-setup.exe -Algorithm SHA256
+  Get-FileHash .\Chriz.Easy.BG_0.1.29_x64-setup.exe -Algorithm SHA256
   ```
-  (`c7941cf5708dabf4acfd9c3981e806851ced348529fe9a453bb755c7915cb54f` for `v0.1.28`)
+  (`16f3a73aea902b4b6b21a477a4930c83b80d456ce7b06a1d97c5f5d28387f4fc` for `v0.1.29`)
 - **Testing scope:** Only English Steam `2.7.3.0` is fully tested; optional **Customize**
   combinations and manual-mod pauses cannot all be playtested individually.
 - **Evandra manual download:** **Evandra** must be downloaded manually from its official
