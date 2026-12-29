@@ -2,8 +2,8 @@
 
 A one-click Windows installer and launcher for ChrizFader's curated **Baldur's Gate: Enhanced
 Edition + Siege of Dragonspear + Baldur's Gate II: Enhanced Edition** playthrough joined via
-**EET** (**501 default components across 75 install runs and 59 mods** in app `v0.1.31` /
-collection `0.1.27`).
+**EET** (**501 default components across 75 install runs and 59 mods** in app `v0.1.32` /
+collection `0.1.28`).
 
 - **Player Guide & Mod List:** **[bg.chrizfader.org/collection](https://bg.chrizfader.org/collection)**
 - **Rules & Balance Changes:** **[bg.chrizfader.org/rules](https://bg.chrizfader.org/rules)**
@@ -73,7 +73,7 @@ clean launcher afterward. Your original games and saves are never modified.
   disguises when *Hide Unidentified Item Appearance* is selected, and a **Configure Item Randomiser**
   button on the launcher home screen).
 - **Quality of life & visuals:** **EEex** (Left-Shift spell overview, empty-container shading,
-  cooldown timers, LuaJIT), **In-game Quality of Life** (`Options -> EEex -> Quality of Life`: live Out-of-Combat Movement & Casting Speed, Fast Trap Detection, and Unpaused Inventory toggles — also patchable onto existing installs via **Updates -> In-game Quality of Life**), **Container QoL** (`Store All`, auto-identify, direct scroll scribing & potion use inside bags), **Store & Fence** (6-tier immersive word readout + live *Show Exact Steal Numbers* toggle), optional **Once-per-spell scribing XP** (Challenge Mode), **BuffBot** (`F11`, `v1.18.0`: party buff automation, temporary
+  cooldown timers, LuaJIT), **In-game Quality of Life** (`Options -> EEex -> Quality of Life`: live Out-of-Combat Movement & Casting Speed, Fast Trap Detection, and Unpaused Inventory toggles — also patchable onto existing installs via **Updates -> In-game Quality of Life**), **Container QoL** (`Store All`, auto-identify, direct scroll scribing & potion use inside bags), **Store & Fence** (6-tier immersive word readout + live *Show Exact Steal Numbers* toggle), optional **Once-per-spell scribing XP** (Challenge Mode), **BuffBot** (`F11`, `v1.18.1`: party buff automation, temporary
   *Auto-Pause: Spell Cast* suppression during buff runs, and multiplayer guest preset persistence),
   **Bubb's Spell Menu Extended**, **Chriz Overhead Text**, **Chriz Multiplayer Fix**
   (lobby crash fix and Load-screen save copy), **Chriz Object Pool** (eliminates the 32,768-object
@@ -108,9 +108,9 @@ clean launcher afterward. Your original games and saves are never modified.
   or this repository's **[Releases](https://github.com/Chrizhermann/chriz-easy-bg/releases)** and
   verify the `SHA256SUMS` digest:
   ```powershell
-  Get-FileHash .\Chriz.Easy.BG_0.1.31_x64-setup.exe -Algorithm SHA256
+  Get-FileHash .\Chriz.Easy.BG_0.1.32_x64-setup.exe -Algorithm SHA256
   ```
-  (`0dde483637b01fe8ce5895283bc4a50c82211b9bcff15ef9e17892a623679e6c` for `v0.1.31`)
+  (`a5b60ca88ef45da985da2d3dad7605f06adf0e1a1a99e50d5334af1843636658` for `v0.1.32`)
 - **Testing scope:** Only English Steam `2.7.3.0` is fully tested; optional **Customize**
   combinations and manual-mod pauses cannot all be playtested individually.
 - **Evandra manual download:** **Evandra** must be downloaded manually from its official
