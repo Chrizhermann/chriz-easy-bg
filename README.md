@@ -108,7 +108,7 @@ clean launcher afterward. Your original games and saves are never modified.
   or this repository's **[Releases](https://github.com/Chrizhermann/chriz-easy-bg/releases)** and
   verify the `SHA256SUMS` digest:
   ```powershell
-  Get-FileHash .\Chriz.Easy.BG_0.1.32_x64-setup.exe -Algorithm SHA256
+  Get-FileHash .\Chriz.Easy.BG_0.1.33_x64-setup.exe -Algorithm SHA256
   ```
   (`a5b60ca88ef45da985da2d3dad7605f06adf0e1a1a99e50d5334af1843636658` for `v0.1.32`)
 - **Testing scope:** Only English Steam `2.7.3.0` is fully tested; optional **Customize**
