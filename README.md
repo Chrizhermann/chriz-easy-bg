@@ -2,7 +2,7 @@
 
 A one-click Windows installer and launcher for ChrizFader's curated **Baldur's Gate: Enhanced
 Edition + Siege of Dragonspear + Baldur's Gate II: Enhanced Edition** playthrough joined via
-**EET** (**501 default components across 75 install runs and 59 mods** in app `v0.1.32` /
+**EET** (**501 default components across 75 install runs and 59 mods** in app `v0.1.33` /
 collection `0.1.28`).
 
 - **Player Guide & Mod List:** **[bg.chrizfader.org/collection](https://bg.chrizfader.org/collection)**
@@ -110,7 +110,7 @@ clean launcher afterward. Your original games and saves are never modified.
   ```powershell
   Get-FileHash .\Chriz.Easy.BG_0.1.33_x64-setup.exe -Algorithm SHA256
   ```
-  (`a5b60ca88ef45da985da2d3dad7605f06adf0e1a1a99e50d5334af1843636658` for `v0.1.32`)
+  (`1b0405cf3cff460016479cd4d44befb06d236bc1abdf9408d86f6d067f022339` for `v0.1.33`)
 - **Testing scope:** Only English Steam `2.7.3.0` is fully tested; optional **Customize**
   combinations and manual-mod pauses cannot all be playtested individually.
 - **Evandra manual download:** **Evandra** must be downloaded manually from its official
