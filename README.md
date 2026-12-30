@@ -2,8 +2,8 @@
 
 A one-click Windows installer and launcher for ChrizFader's curated **Baldur's Gate: Enhanced
 Edition + Siege of Dragonspear + Baldur's Gate II: Enhanced Edition** playthrough joined via
-**EET** (**501 default components across 75 install runs and 59 mods** in app `v0.1.34` /
-collection `0.1.29`).
+**EET** (**501 default components across 75 install runs and 59 mods** in app `v0.1.35` /
+collection `0.1.30`).
 
 - **Player Guide & Mod List:** **[bg.chrizfader.org/collection](https://bg.chrizfader.org/collection)**
 - **Rules & Balance Changes:** **[bg.chrizfader.org/rules](https://bg.chrizfader.org/rules)**
@@ -55,9 +55,9 @@ clean launcher afterward. Your original games and saves are never modified.
 
 ### Gameplay Highlights
 
-- **One seamless saga (BG1 → SoD → SoA → ToB):** Joins the full trilogy with **EET**, **SoD Remix** (`v0.6.20`: direct Ducal Palace opening, silent lump-sum XP, post-War-Council Korlasz,
+- **One seamless saga (BG1 → SoD → SoA → ToB):** Joins the full trilogy with **EET**, **SoD Remix** (`v0.6.21`: direct Ducal Palace opening, silent lump-sum XP, post-War-Council Korlasz,
   engine-native pre-SoD 3-choice Skip menu, early BG1 companions, revamped Bridgefort, Boareskyr
-  Bridge, Avernus, and dormant-safe live-toggleable Insane bridge sequencers `257`), and **Ascension** for Throne of Bhaal.
+  Bridge, clean stone Avernus one-way portal with confirmation dialog, and dormant-safe live-toggleable Insane bridge sequencers `257`), and **Ascension** for Throne of Bhaal.
 - **Smarter tactical combat & balance:** **Sword Coast Stratagems**, **Spell Revisions**, **BG
   Rebalance** (`v0.8.23`: *Choose Your Run* on the default, LeUI, Infinity UI++ and Dragonspear UI++ start screens, automatic difficulty confirmation, Run Certificates, crash-safe Ironman
   backup journal, True Time Stop, Round Clock, Ducal Palace Coronation hostility & Confusion fix,
@@ -108,9 +108,9 @@ clean launcher afterward. Your original games and saves are never modified.
   or this repository's **[Releases](https://github.com/Chrizhermann/chriz-easy-bg/releases)** and
   verify the `SHA256SUMS` digest:
   ```powershell
-  Get-FileHash .\Chriz.Easy.BG_0.1.34_x64-setup.exe -Algorithm SHA256
+  Get-FileHash .\Chriz.Easy.BG_0.1.35_x64-setup.exe -Algorithm SHA256
   ```
-  (`763e3779c5204a4cbf523b74eb61f4413bbeedec6db91cc1ff55032a2fb3fcad` for `v0.1.34`)
+  (`aa998e1535797c91aebb2f52f963310cc223e50825210b5f53ec28a022ce1929` for `v0.1.35`)
 - **Testing scope:** Only English Steam `2.7.3.0` is fully tested; optional **Customize**
   combinations and manual-mod pauses cannot all be playtested individually.
 - **Evandra manual download:** **Evandra** must be downloaded manually from its official
