@@ -2,8 +2,8 @@
 
 A one-click Windows installer and launcher for ChrizFader's curated **Baldur's Gate: Enhanced
 Edition + Siege of Dragonspear + Baldur's Gate II: Enhanced Edition** playthrough joined via
-**EET** (**501 default components across 75 install runs and 59 mods** in app `v0.1.33` /
-collection `0.1.28`).
+**EET** (**501 default components across 75 install runs and 59 mods** in app `v0.1.34` /
+collection `0.1.29`).
 
 - **Player Guide & Mod List:** **[bg.chrizfader.org/collection](https://bg.chrizfader.org/collection)**
 - **Rules & Balance Changes:** **[bg.chrizfader.org/rules](https://bg.chrizfader.org/rules)**
@@ -59,7 +59,7 @@ clean launcher afterward. Your original games and saves are never modified.
   engine-native pre-SoD 3-choice Skip menu, early BG1 companions, revamped Bridgefort, Boareskyr
   Bridge, Avernus, and dormant-safe live-toggleable Insane bridge sequencers `257`), and **Ascension** for Throne of Bhaal.
 - **Smarter tactical combat & balance:** **Sword Coast Stratagems**, **Spell Revisions**, **BG
-  Rebalance** (`v0.8.22`: unified New Game *Choose Your Run* & Run Certificates, crash-safe Ironman
+  Rebalance** (`v0.8.23`: *Choose Your Run* on the default, LeUI, Infinity UI++ and Dragonspear UI++ start screens, automatic difficulty confirmation, Run Certificates, crash-safe Ironman
   backup journal, True Time Stop, Round Clock, Ducal Palace Coronation hostility & Confusion fix,
   fairer spells and items, AoE ranged on-hit fix, Apex Dragons, and dormant-safe live-toggleable
   Challenge Mode rules), **Rogue Rebalancing**, **IWDification** spells, and
@@ -73,7 +73,7 @@ clean launcher afterward. Your original games and saves are never modified.
   disguises when *Hide Unidentified Item Appearance* is selected, and a **Configure Item Randomiser**
   button on the launcher home screen).
 - **Quality of life & visuals:** **EEex** (Left-Shift spell overview, empty-container shading,
-  cooldown timers, LuaJIT), **In-game Quality of Life** (`Options -> EEex -> Quality of Life`: live Out-of-Combat Movement & Casting Speed, Fast Trap Detection, and Unpaused Inventory toggles — also patchable onto existing installs via **Updates -> In-game Quality of Life**), **Container QoL** (`Store All`, auto-identify, direct scroll scribing & potion use inside bags), **Store & Fence** (6-tier immersive word readout + live *Show Exact Steal Numbers* toggle), optional **Once-per-spell scribing XP** (Challenge Mode), **BuffBot** (`F11`, `v1.18.1`: party buff automation, temporary
+  cooldown timers, LuaJIT), **In-game Quality of Life** (`Options -> EEex -> Quality of Life`: live Out-of-Combat Movement & Casting Speed, Fast Trap Detection, and Unpaused Inventory toggles — also patchable onto existing installs via **Updates -> In-game Quality of Life**), **Container QoL** (`Store All`, auto-identify, direct scroll scribing & potion use inside bags), **Store & Fence** (6-tier immersive word readout + live *Show Exact Steal Numbers* toggle), optional **Once-per-spell scribing XP** (Challenge Mode), **BuffBot** (`F11`, `v1.19.0`: party buff automation with scrolls, wands and familiar targets, temporary
   *Auto-Pause: Spell Cast* suppression during buff runs, and multiplayer guest preset persistence),
   **Bubb's Spell Menu Extended**, **Chriz Overhead Text**, **Chriz Multiplayer Fix**
   (lobby crash fix and Load-screen save copy), **Chriz Object Pool** (eliminates the 32,768-object
@@ -108,9 +108,9 @@ clean launcher afterward. Your original games and saves are never modified.
   or this repository's **[Releases](https://github.com/Chrizhermann/chriz-easy-bg/releases)** and
   verify the `SHA256SUMS` digest:
   ```powershell
-  Get-FileHash .\Chriz.Easy.BG_0.1.33_x64-setup.exe -Algorithm SHA256
+  Get-FileHash .\Chriz.Easy.BG_0.1.34_x64-setup.exe -Algorithm SHA256
   ```
-  (`1b0405cf3cff460016479cd4d44befb06d236bc1abdf9408d86f6d067f022339` for `v0.1.33`)
+  (`763e3779c5204a4cbf523b74eb61f4413bbeedec6db91cc1ff55032a2fb3fcad` for `v0.1.34`)
 - **Testing scope:** Only English Steam `2.7.3.0` is fully tested; optional **Customize**
   combinations and manual-mod pauses cannot all be playtested individually.
 - **Evandra manual download:** **Evandra** must be downloaded manually from its official
