@@ -2,8 +2,8 @@
 
 A one-click Windows installer and launcher for ChrizFader's curated **Baldur's Gate: Enhanced
 Edition + Siege of Dragonspear + Baldur's Gate II: Enhanced Edition** playthrough joined via
-**EET** (**501 default components across 75 install runs and 59 mods** in app `v0.1.36` /
-collection `0.1.31`).
+**EET** (**501 default components across 75 install runs and 59 mods** in app `v0.1.37` /
+collection `0.1.32`).
 
 - **Player Guide & Mod List:** **[bg.chrizfader.org/collection](https://bg.chrizfader.org/collection)**
 - **Rules & Balance Changes:** **[bg.chrizfader.org/rules](https://bg.chrizfader.org/rules)**
@@ -53,9 +53,16 @@ clean launcher afterward. Your original games and saves are never modified.
    Overlay** alongside play. The modded copy keeps its own isolated profile in Documents so saves
    and portraits stay separate.
 
+### Installation help
+
+- If **EET import** stopped while accessing the Trilogy folder in Documents, update the app and retry the failed step. EET now uses its own setup folder. The finished game still uses its private save profile in Documents.
+- For **external drives**, open **My installs** and choose **Delete / remove installation…**. For a disconnected drive, **Remove from list** keeps your files and saves. To delete the installation folder, reconnect the drive first and check the path before confirming.
+- Save **diagnostics** as a ZIP in Downloads or another writable folder outside the campaign. Review the contents before sharing.
+- Easy BG installs SoD Remix in English. The [standalone mod](https://github.com/Chrizhermann/chriz-sod-rebalance/releases/tag/v0.6.22) also offers Simplified Chinese.
+
 ### Gameplay Highlights
 
-- **One seamless saga (BG1 → SoD → SoA → ToB):** Joins the full trilogy with **EET**, **SoD Remix** (`v0.6.21`: direct Ducal Palace opening, silent lump-sum XP, post-War-Council Korlasz,
+- **One seamless saga (BG1 → SoD → SoA → ToB):** Joins the full trilogy with **EET**, **SoD Remix** (`v0.6.22`: direct Ducal Palace opening, silent lump-sum XP, post-War-Council Korlasz,
   engine-native pre-SoD 3-choice Skip menu, early BG1 companions, revamped Bridgefort, Boareskyr
   Bridge, clean stone Avernus one-way portal with confirmation dialog, and dormant-safe live-toggleable Insane bridge sequencers `257`), and **Ascension** for Throne of Bhaal.
 - **Smarter tactical combat & balance:** **Sword Coast Stratagems**, **Spell Revisions**, **BG
@@ -63,7 +70,7 @@ clean launcher afterward. Your original games and saves are never modified.
   backup journal, True Time Stop, Round Clock, Ducal Palace Coronation hostility & Confusion fix,
   fairer spells and items, AoE ranged on-hit fix, Apex Dragons, and dormant-safe live-toggleable
   Challenge Mode rules), **Rogue Rebalancing**, **IWDification** spells, and
-  **Chriz BG Modpack** (`v0.2.0-alpha.39`: companion continuity, Rasaad BG1 ambush guard, reader-level scroll
+  **Chriz BG Modpack** (`v0.2.0-alpha.40`: companion continuity, Rasaad BG1 ambush guard, reader-level scroll
   casting, Fast Traps, BG1 early-party XP boost, instant Watcher's Keep teleporters, fixes, and
   dormant-safe live-toggleable `235` / `652` / `680` Challenge Mode rules).
 - **Kits, companions & randomized loot:** **The Artisan's Kitpack**, **Bardic Wonders**,
@@ -108,9 +115,9 @@ clean launcher afterward. Your original games and saves are never modified.
   or this repository's **[Releases](https://github.com/Chrizhermann/chriz-easy-bg/releases)** and
   verify the `SHA256SUMS` digest:
   ```powershell
-  Get-FileHash .\Chriz.Easy.BG_0.1.36_x64-setup.exe -Algorithm SHA256
+  Get-FileHash .\Chriz.Easy.BG_0.1.37_x64-setup.exe -Algorithm SHA256
   ```
-  (`0344f3981544dd1faa79c253d4b438482e555fc7d133873a2c87d73fc19b5925` for `v0.1.36`)
+  (`d1b7ac6e69a6ccb86d6e74ed7cd362447f79e15a06d8391cde7efd36728add36` for `v0.1.37`)
 - **Testing scope:** Only English Steam `2.7.3.0` is fully tested; optional **Customize**
   combinations and manual-mod pauses cannot all be playtested individually.
 - **Evandra manual download:** **Evandra** must be downloaded manually from its official
