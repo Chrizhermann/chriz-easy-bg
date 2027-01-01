@@ -2,12 +2,13 @@
 
 A one-click Windows installer and launcher for ChrizFader's curated **Baldur's Gate: Enhanced
 Edition + Siege of Dragonspear + Baldur's Gate II: Enhanced Edition** playthrough joined via
-**EET** (**501 default components across 75 install runs and 59 mods** in app `v0.1.39` /
-collection `0.1.34`).
+**EET** (**501 default components across 75 install runs and 59 mods** in app `v0.1.40` /
+collection `0.1.35`).
 
 - **Player Guide & Mod List:** **[bg.chrizfader.org/collection](https://bg.chrizfader.org/collection)**
 - **Rules & Balance Changes:** **[bg.chrizfader.org/rules](https://bg.chrizfader.org/rules)**
 - **Download Installer:** **[Latest Release](https://github.com/Chrizhermann/chriz-easy-bg/releases/latest)**
+- **Already playing with the early party XP boost (695)?** Close the game, update the launcher and select your game in **Updates**. Choose **Check for a SoA party XP update**, then **Update SoA party XP**. Continue your current save. The bonus applies to future shared awards in Shadows of Amn. Each extra living member adds 70% below 500,000 XP per character and 35% up to 1,250,000 XP. **Undo** restores the previous script. Earned XP stays in your save.
 - **Existing BG installations with Modpack alpha.40 and Campaign XP Caps** can use the [separate dual-class level-up update](https://github.com/Chrizhermann/chriz-bg-modpack/releases/tag/v0.2.0-alpha.41). Updating the app alone leaves installed game files unchanged.
 
 ---
@@ -71,8 +72,8 @@ clean launcher afterward. Your original games and saves are never modified.
   backup journal, True Time Stop, Round Clock, Ducal Palace Coronation hostility & Confusion fix,
   fairer spells and items, AoE ranged on-hit fix, Apex Dragons, and dormant-safe live-toggleable
   Challenge Mode rules), **Rogue Rebalancing**, **IWDification** spells, and
-  **Chriz BG Modpack** (`v0.2.0-alpha.41`: companion continuity, Rasaad BG1 ambush guard, reader-level scroll
-  casting, Fast Traps, BG1 early-party XP boost, instant Watcher's Keep teleporters, fixes, and
+  **Chriz BG Modpack** (`v0.2.0-alpha.43`: companion continuity, Rasaad BG1 ambush guard, reader-level scroll
+  casting, Fast Traps, BG1 and Shadows of Amn early party XP boost, instant Watcher's Keep teleporters, fixes, and
   dormant-safe live-toggleable `235` / `652` / `680` Challenge Mode rules).
 - **Kits, companions & randomized loot:** **The Artisan's Kitpack**, **Bardic Wonders**,
   companions (**Evandra**, **Fade**, **Pai'Na**, **Sarah**, **Safana in Amn**, **Sirene**,
@@ -116,9 +117,9 @@ clean launcher afterward. Your original games and saves are never modified.
   or this repository's **[Releases](https://github.com/Chrizhermann/chriz-easy-bg/releases)** and
   verify the `SHA256SUMS` digest:
   ```powershell
-  Get-FileHash .\Chriz.Easy.BG_0.1.39_x64-setup.exe -Algorithm SHA256
+  Get-FileHash .\Chriz.Easy.BG_0.1.40_x64-setup.exe -Algorithm SHA256
   ```
-  (`93063c2d62014f3b24af1c424383e362662e0eeb9bd63da77824fd712cf762ee` for `v0.1.39`)
+  (`4ff8d85f5db186f6369fe68552d3ffdaf2361dc4a486c669000e1a67158e3b3c` for `v0.1.40`)
 - **Testing scope:** Only English Steam `2.7.3.0` is fully tested; optional **Customize**
   combinations and manual-mod pauses cannot all be playtested individually.
 - **Evandra manual download:** **Evandra** must be downloaded manually from its official
