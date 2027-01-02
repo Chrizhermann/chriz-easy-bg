@@ -2,12 +2,14 @@
 
 A one-click Windows installer and launcher for ChrizFader's curated **Baldur's Gate: Enhanced
 Edition + Siege of Dragonspear + Baldur's Gate II: Enhanced Edition** playthrough joined via
-**EET** (**501 default components across 75 install runs and 59 mods** in app `v0.1.41` /
+**EET** (**501 default components across 75 install runs and 59 mods** in app `v0.1.42` /
 collection `0.1.36`).
 
 - **Player Guide & Mod List:** **[bg.chrizfader.org/collection](https://bg.chrizfader.org/collection)**
 - **Rules & Balance Changes:** **[bg.chrizfader.org/rules](https://bg.chrizfader.org/rules)**
 - **Download Installer:** **[Latest Release](https://github.com/Chrizhermann/chriz-easy-bg/releases/latest)**
+- **Want a lighter setup?** Under **Starting setup**, choose **Quality of life only**. You get the EE Fixpack, selected fixes, EEex, BuffBot, inventory search, Store All and rotating saves. SCS and combat overhauls stay off. Select **Customize** to change the choices. Use **Show all mods** to see the full list.
+- **Already playing?** Update the launcher and keep your current game and saves. To play the lighter setup, create a separate installation and start a fresh game there. With collection 0.1.36 you can also [import the choices file](https://github.com/Chrizhermann/chriz-easy-bg/releases/download/v0.1.42/Chriz-Easy-BG-Quality-of-Life-0.1.36.json) under **Customize > Import choices**. In 0.1.41, turn off **Fast Traps** in EEex Options for normal detection timing.
 - **Already playing with the early party XP boost (695)?** Close the game, update the launcher and select your game in **Updates**. Choose **Check for a SoA party XP update**, then **Update SoA party XP**. Continue your current save. The bonus applies to future shared awards in Shadows of Amn. Each extra living member adds 70% below 500,000 XP per character and 35% up to 1,250,000 XP. **Undo** restores the previous script. Earned XP stays in your save.
 - **Existing BG installations with Modpack alpha.40 and Campaign XP Caps** can use the [separate dual-class level-up update](https://github.com/Chrizhermann/chriz-bg-modpack/releases/tag/v0.2.0-alpha.41). Updating the app alone leaves installed game files unchanged.
 
@@ -44,11 +46,9 @@ clean launcher afterward. Your original games and saves are never modified.
 2. **Confirm game sources & destination:** Check the detected BG:EE + SoD and BG2:EE folders (or
    use **Change source**), enter an **Install name**, and choose a new, empty **Install location**
    outside your Steam/GOG folders.
-3. **Recommended or Customize:** Leave **Chris's Recommended** ready (all 11 Challenge Mode
-   members ship dormant-safe and live-toggleable under EEex so you choose **Gold (*Chriz
-   Challenge*)**, **Silver (*Adventurer's Run*)**, or **Custom Run** right at New Game — plus
-   toggle **Chriz Item Randomiser** on the install screen), or open **Customize** to pick a UI
-   theme, add optional quests/companions, or insert manual-mod pauses.
+3. **Pick a starting setup.** Keep **Full curated setup** for the stream experience, or choose
+   **Quality of life only** for fixes and convenience tools. Both support **Customize**.
+   In the lighter setup, press **F11** for BuffBot and **Ctrl+F** for inventory search.
 4. **Click Install Chriz Easy BG:** Keep your PC awake. Download or skip **Evandra** when prompted,
    and use **Pause after current mod** anytime to resume later from **My installs**.
 5. **Click Play Chriz Easy BG:** Optionally enable **Start Radar with the game** to run **BG Radar
@@ -62,7 +62,7 @@ clean launcher afterward. Your original games and saves are never modified.
 - Save **diagnostics** as a ZIP in Downloads or another writable folder outside the campaign. Review the contents before sharing.
 - Easy BG installs SoD Remix in English. The [standalone mod](https://github.com/Chrizhermann/chriz-sod-rebalance/releases/tag/v0.6.22) also offers Simplified Chinese.
 
-### Gameplay Highlights
+### Full curated setup highlights
 
 - **One seamless saga (BG1 → SoD → SoA → ToB):** Joins the full trilogy with **EET**, **SoD Remix** (`v0.6.22`: direct Ducal Palace opening, silent lump-sum XP, post-War-Council Korlasz,
   engine-native pre-SoD 3-choice Skip menu, early BG1 companions, revamped Bridgefort, Boareskyr
@@ -72,7 +72,7 @@ clean launcher afterward. Your original games and saves are never modified.
   backup journal, True Time Stop, Round Clock, Ducal Palace Coronation hostility & Confusion fix,
   fairer spells and items, AoE ranged on-hit fix, Apex Dragons, and dormant-safe live-toggleable
   Challenge Mode rules), **Rogue Rebalancing**, **IWDification** spells, and
-  **Chriz BG Modpack** (`v0.2.0-alpha.43`: companion continuity, Rasaad BG1 ambush guard, reader-level scroll
+  **Chriz BG Modpack** (`v0.2.0-alpha.44`: companion continuity, Rasaad BG1 ambush guard, reader-level scroll
   casting, Fast Traps, BG1 and Shadows of Amn early party XP boost, instant Watcher's Keep teleporters, fixes, and
   dormant-safe live-toggleable `235` / `652` / `680` Challenge Mode rules).
 - **Kits, companions & randomized loot:** **The Artisan's Kitpack**, **Bardic Wonders**,
@@ -117,9 +117,9 @@ clean launcher afterward. Your original games and saves are never modified.
   or this repository's **[Releases](https://github.com/Chrizhermann/chriz-easy-bg/releases)** and
   verify the `SHA256SUMS` digest:
   ```powershell
-  Get-FileHash .\Chriz.Easy.BG_0.1.41_x64-setup.exe -Algorithm SHA256
+  Get-FileHash .\Chriz.Easy.BG_0.1.42_x64-setup.exe -Algorithm SHA256
   ```
-  (`81014cb7cc0bf1fee40a7c59de71b514fc3c624af799ea09e6ea8f9c44cf1596` for `v0.1.41`)
+  (`c32f89f01591a2d682517e711a3246965b31482ee514de8af8dd8b30cad425f2` for `v0.1.42`)
 - **Testing scope:** Only English Steam `2.7.3.0` is fully tested; optional **Customize**
   combinations and manual-mod pauses cannot all be playtested individually.
 - **Evandra manual download:** **Evandra** must be downloaded manually from its official
